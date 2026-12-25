@@ -50,7 +50,7 @@ services:
       - synapse-oidc-secret
 
   chat:
-    image: ghcr.io/openasy/chat:0.1.1
+    image: ghcr.io/openasy/chat:0.2.0
     restart: unless-stopped
     depends_on: [synapse]
     read_only: true
