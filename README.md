@@ -135,6 +135,8 @@ provider and `OPENASY_OIDC_DEFAULT_ROLE=user`, or is invited as a member with th
 | `CHAT_IDENTITY_TOKEN_FILE` | `/run/secrets/identity-token` | An Identity API token with the viewer role, or `CHAT_IDENTITY_TOKEN` |
 | `OPENASY_ORGANIZATION` | `Company` | The company space's name |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher and Meet |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `CHAT_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key (ADR 0021) |
 | `CHAT_DB` | `/data/chat.db` | SQLite file (WAL), on the `/data` volume, with export archives next to it |
 | `CHAT_METRICS_PORT` | | Serve `/metrics` on this port only (ADR 0026) |
