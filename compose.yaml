@@ -13,7 +13,7 @@
 #   docker compose logs chat | grep 'no owner yet'   # the one-time link that creates the owner account
 services:
   postgres:
-    image: postgres:17
+    image: postgres:18
     restart: unless-stopped
     volumes:
       - postgres-data:/var/lib/postgresql/data # every message: keep it in your backups
